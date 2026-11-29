@@ -3,3 +3,7 @@
 dist/
 .DS_Store
 *.xcodeproj
+
+# Local Xcode build output and user-specific settings
+DerivedData/
+xcuserdata/

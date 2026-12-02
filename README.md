@@ -52,6 +52,8 @@ open dist/Docklet.app
 
 That script produces a universal (Apple silicon and Intel) `dist/Docklet.app`,
 ad-hoc signs it, and writes a zip plus a SHA-256 checksum beside it.
+The version argument defaults to `0.0.0-dev`; prerelease suffixes are kept in
+the zip filename but omitted from the app's `CFBundleShortVersionString`.
 `BUILD_NUMBER` (digits only, default `1`) is written to `CFBundleVersion`.
 `OUTPUT_DIR` (default `dist/` in the repo root) chooses where the app, zip, and checksum are written.
 Use an absolute path when setting `OUTPUT_DIR`: the script changes its working

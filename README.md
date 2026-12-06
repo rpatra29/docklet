@@ -60,6 +60,13 @@ Use an absolute path when setting `OUTPUT_DIR`: the script changes its working
 directory during the build. Packaging replaces `Docklet.app` and any zip and
 checksum for the selected version in that output directory.
 
+For example, to package a prerelease with a custom build number and output
+folder, run from the repository root:
+
+```bash
+BUILD_NUMBER=42 OUTPUT_DIR="$PWD/artifacts" ./Scripts/package.sh 1.0.0-beta.1
+```
+
 ## Publish a release
 
 GitHub Actions builds pull requests and pushes to `main`. Pushing a version tag

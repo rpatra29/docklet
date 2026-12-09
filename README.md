@@ -69,8 +69,12 @@ BUILD_NUMBER=42 OUTPUT_DIR="$PWD/artifacts" ./Scripts/package.sh 1.0.0-beta.1
 
 ## Publish a release
 
-GitHub Actions builds pull requests and pushes to `main`. Pushing a version tag
-also publishes a GitHub Release of the packaged app:
+GitHub Actions builds pull requests and pushes to `main`. The completed workflow
+run includes a `Docklet-macOS-<run ID>` artifact containing the zip and checksum;
+artifacts are retained for 14 days. Find the run under the repository's **Actions**
+tab and download its artifact from the run summary.
+
+Pushing a version tag also publishes a GitHub Release of the packaged app:
 
 ```bash
 git tag v1.0.0

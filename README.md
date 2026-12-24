@@ -11,6 +11,9 @@ clipboard history, and system stats. It works on Macs with or without a notch.
 - macOS 13 or later
 - Swift 5.9 or later and Xcode command-line tools (Xcode 15+; for source builds)
 
+Run `swift --version` before building to check that the active toolchain meets
+the minimum version declared in [`Package.swift`](Package.swift).
+
 ## Install
 
 Download the latest `Docklet-<version>-macOS.zip` from
